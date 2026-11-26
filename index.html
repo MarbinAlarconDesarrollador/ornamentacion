@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0F1115">
+  <meta name="description" content="Fabricación e instalación de domos, puertas, rejas, ventanas y estructuras metálicas en Piedecuesta y su área metropolitana.">
+  <meta name="color-scheme" content="dark light">
+  <title>Manuel Pedraza Ornamentación | Acero, luz y precisión</title>
+  <link rel="manifest" href="./manifest.json">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F1115'/%3E%3Cpath d='M14 48V16h8l10 18 10-18h8v32h-7V30L32 48 21 30v18z' fill='%23F97316'/%3E%3C/svg%3E">
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230F1115'/%3E%3Cpath d='M14 48V16h8l10 18 10-18h8v32h-7V30L32 48 21 30v18z' fill='%23F97316'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    (() => {
+      try {
+        const theme = localStorage.getItem('mp-theme');
+        const a11y = JSON.parse(localStorage.getItem('mp-a11y') || '{}');
+        const resolvedTheme = theme || 'dark';
+        document.documentElement.dataset.theme = resolvedTheme;
+        const themeColor = document.querySelector('meta[name="theme-color"]');
+        if (themeColor) themeColor.content = resolvedTheme === 'light' ? '#F8FAFC' : '#0F1115';
+        const fontScale = Number(a11y.fontScale);
+        if (Number.isFinite(fontScale)) document.documentElement.style.setProperty('--font-scale', Math.min(1.5, Math.max(.85, fontScale)));
+        if (a11y.highContrast) document.documentElement.classList.add('high-contrast');
+        if (a11y.reduceMotion || matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('reduce-motion');
+        if (a11y.highlight) document.documentElement.classList.add('highlight-controls');
+      } catch (_) {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    })();
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <div class="scroll-progress" id="scroll-progress" role="progressbar" aria-label="Progreso de lectura" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <span></span>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <nav class="nav-wrap container" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Manuel Pedraza Ornamentación, inicio">
+        <span class="brand-mark">MP</span>
+        <span class="brand-copy"><strong>Pedraza</strong><small>Ornamentación</small></span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-panel" id="primary-nav">
+        <div class="nav-links">
+          <a href="#enfoque">Enfoque</a>
+          <a href="#especialidades">Especialidades</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#proceso">Proceso</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Cambiar a tema claro" aria-pressed="false" aria-controls="main">
+            <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"/></svg>
+          </button>
+          <button class="install-button" id="install-button" type="button" aria-label="Instalar aplicación" aria-expanded="false" aria-controls="main" hidden>Instalar App</button>
+          <a class="button button-small button-primary nav-quote" href="#cotizar">Cotizar <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <aside class="a11y-widget" aria-label="Herramientas de accesibilidad">
+    <button class="a11y-trigger" id="a11y-trigger" type="button" aria-label="Abrir opciones de accesibilidad" aria-expanded="false" aria-controls="a11y-panel">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 9h8M12 9v9m-4-4 4-2 4 2"/></svg>
+      <span class="sr-only">Accesibilidad</span>
+    </button>
+    <div class="a11y-panel" id="a11y-panel" aria-label="Opciones de accesibilidad" hidden>
+      <div class="a11y-heading"><strong>Accesibilidad</strong><button class="panel-close" id="a11y-close" type="button" aria-label="Cerrar opciones de accesibilidad" aria-controls="a11y-panel">×</button></div>
+      <div class="font-controls" aria-label="Tamaño del texto">
+        <button type="button" data-font-step="-1" aria-label="Reducir tamaño del texto" aria-pressed="false" aria-controls="main">A−</button>
+        <button type="button" data-font-step="0" aria-label="Restablecer tamaño del texto" aria-pressed="true" aria-controls="main">A</button>
+        <button type="button" data-font-step="1" aria-label="Aumentar tamaño del texto" aria-pressed="false" aria-controls="main">A+</button>
+      </div>
+      <label class="a11y-option"><span>Alto contraste</span><input id="contrast-toggle" type="checkbox" aria-label="Activar alto contraste" aria-controls="main"></label>
+      <label class="a11y-option"><span>Reducir animaciones</span><input id="motion-toggle" type="checkbox" aria-label="Reducir animaciones" aria-controls="main"></label>
+      <label class="a11y-option"><span>Resaltar enlaces y botones</span><input id="highlight-toggle" type="checkbox" aria-label="Resaltar enlaces y botones" aria-controls="main"></label>
+      <button class="reset-a11y" id="reset-a11y" type="button" aria-label="Restablecer todas las opciones de accesibilidad" aria-controls="main">Restablecer todo</button>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+      <canvas id="sparks" aria-hidden="true"></canvas>
+      <div class="hero-ghost" data-parallax="0.11" aria-hidden="true">METAL <span>·</span> LUZ</div>
+      <div class="hero-content container">
+        <div class="hero-kicker reveal"><span class="status-dot"></span> PIEDECUESTA · SANTANDER</div>
+        <h1 id="hero-title" class="reveal">Ingeniería en <span>metal</span> y <span>luz</span> para espacios residenciales e industriales.</h1>
+        <p class="hero-intro reveal">Diseñamos, fabricamos e instalamos soluciones metálicas con precisión y oficio. La trayectoria de Manuel Pedraza Ornamentación al servicio de Piedecuesta y su área metropolitana.</p>
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#cotizar">Solicitar cotización <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#especialidades">Ver especialidades <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta reveal"><span>Diseño a medida</span><i></i><span>Fabricación local</span><i></i><span>Instalación garantizada</span></div>
+      </div>
+      <a class="scroll-cue" href="#enfoque"><span class="scroll-line"></span><span>Haz scroll para explorar</span></a>
+      <div class="hero-index" aria-hidden="true">01 / 06</div>
+    </section>
+
+    <section class="section section-focus" id="enfoque" aria-labelledby="focus-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 — UN OFICIO, DOS ESCALAS</p>
+          <h2 id="focus-title">Soluciones que se adaptan<br><span>a cada espacio.</span></h2>
+          <p>Un mismo compromiso con la calidad, aplicado a proyectos de distintas dimensiones y necesidades.</p>
+        </div>
+        <div class="focus-grid">
+          <article class="focus-card reveal-left">
+            <div class="focus-card-top"><span class="card-number">01</span><span class="card-icon" aria-hidden="true">⌂</span></div>
+            <p class="eyebrow">HOGARES Y CONJUNTOS</p><h3>Residencial</h3>
+            <p>El equilibrio entre estética, seguridad y luz natural para disfrutar cada rincón de tu hogar.</p>
+            <ul><li>Diseños que integran arquitectura y entorno</li><li>Seguridad sin renunciar a la luz</li><li>Acabados y medidas a tu gusto</li></ul>
+            <a class="text-link" href="#cotizar">Hablemos de tu proyecto <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="focus-card focus-card-dark reveal-right">
+            <div class="focus-card-top"><span class="card-number">02</span><span class="card-icon" aria-hidden="true">▦</span></div>
+            <p class="eyebrow">COMERCIO E INDUSTRIA</p><h3>Comercial / Industrial</h3>
+            <p>Estructuras de alto desempeño pensadas para la operación diaria y los retos de gran escala.</p>
+            <ul><li>Alta resistencia para uso intensivo</li><li>Soluciones de gran formato</li><li>Acompañamiento técnico y normativo</li></ul>
+            <a class="text-link" href="#cotizar">Cuéntanos qué necesitas <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-services" id="especialidades" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-heading section-heading-row reveal">
+          <div><p class="eyebrow">02 — LO QUE HACEMOS</p><h2 id="services-title">Metal trabajado<br><span>con intención.</span></h2></div>
+          <p>Del primer trazo al último ajuste: fabricación e instalación pensadas para durar.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card service-featured reveal">
+            <div class="service-image image-dome" role="img" aria-label="Domo de estructura metálica y cubierta translúcida" style="--image:url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=80')">
+              <span class="service-index">01 / 05</span><span class="service-stamp">LUZ<br>+ ESPACIO</span>
+            </div>
+            <div class="service-body"><div class="service-title"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 36 24 8l19 28M11 27h26M16 19h16M8 36h32M24 8v28"/></svg><h3>Domos</h3></div><p>Domos en policarbonato o vidrio templado que bañan tus espacios de luz natural, con estructuras calculadas para una cubierta segura y duradera.</p><button class="more-toggle" type="button" aria-expanded="false" aria-controls="detail-domo">Ver más <span aria-hidden="true">＋</span></button><div class="service-extra" id="detail-domo" hidden>Asesoría en selección de cubierta, diseño de estructura, sellado e instalación para patios, terrazas, escaleras y zonas comunes.</div></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image image-door" role="img" aria-label="Puerta contemporánea de metal" style="--image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80')"><span class="service-index">02 / 05</span></div>
+            <div class="service-body"><div class="service-title"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 42V6h26v36M17 42V12h14v30M27 27h1"/></svg><h3>Puertas</h3></div><p>Puertas de seguridad y portones automáticos, fabricados a medida con materiales y acabados para uso residencial o comercial.</p><button class="more-toggle" type="button" aria-expanded="false" aria-controls="detail-puertas">Ver más <span aria-hidden="true">＋</span></button><div class="service-extra" id="detail-puertas" hidden>Preparación para automatización o integración de motor, cerraduras confiables y diseños que complementan la fachada.</div></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image image-grille" role="img" aria-label="Detalle de reja metálica artesanal" style="--image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80')"><span class="service-index">03 / 05</span></div>
+            <div class="service-body"><div class="service-title"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 8v32M17 8v32M27 8v32M37 8v32M5 15h38M5 33h38"/></svg><h3>Rejas</h3></div><p>Rejas perimetrales, cerramientos y protecciones con geometrías limpias que suman seguridad y carácter arquitectónico.</p><button class="more-toggle" type="button" aria-expanded="false" aria-controls="detail-rejas">Ver más <span aria-hidden="true">＋</span></button><div class="service-extra" id="detail-rejas" hidden>Fabricadas en perfiles resistentes, con alternativas de diseño, tratamiento y pintura para interior y exterior.</div></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image image-window" role="img" aria-label="Ventanas de aluminio con perfilería moderna" style="--image:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80')"><span class="service-index">04 / 05</span></div>
+            <div class="service-body"><div class="service-title"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 8h38v32H5zM24 8v32M5 24h38M9 12l11 9m-11 0 11-9"/></svg><h3>Ventanas</h3></div><p>Ventanas en aluminio y perfilería seleccionada para aprovechar la iluminación, favorecer la ventilación y enmarcar las vistas.</p><button class="more-toggle" type="button" aria-expanded="false" aria-controls="detail-ventanas">Ver más <span aria-hidden="true">＋</span></button><div class="service-extra" id="detail-ventanas" hidden>Configuración a medida para distintos vanos, estilos y necesidades de apertura, con instalación precisa.</div></div>
+          </article>
+          <article class="service-card reveal">
+            <div class="service-image image-structure" role="img" aria-label="Estructura metálica de gran formato" style="--image:url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=900&q=80')"><span class="service-index">05 / 05</span></div>
+            <div class="service-body"><div class="service-title"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 40 24 7l19 33M13 26h22M9 33h30M24 7v33M15 22l18 11m0-11L15 33"/></svg><h3>Estructuras metálicas</h3></div><p>Cubiertas, mezanines, bodegas y pérgolas diseñados para responder a las exigencias de cada proyecto y su escala.</p><button class="more-toggle" type="button" aria-expanded="false" aria-controls="detail-estructuras">Ver más <span aria-hidden="true">＋</span></button><div class="service-extra" id="detail-estructuras" hidden>Levantamiento, fabricación e instalación con acompañamiento técnico para proyectos comerciales, industriales y residenciales.</div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-gallery" id="proyectos" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-heading section-heading-row reveal">
+          <div><p class="eyebrow">03 — TRABAJO QUE HABLA</p><h2 id="gallery-title">Hecho para durar.<br><span>Pensado para ti.</span></h2></div>
+          <div class="gallery-filters" role="group" aria-label="Filtrar proyectos">
+            <button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true" aria-controls="gallery-grid">Todos</button>
+            <button type="button" class="filter-button" data-filter="residential" aria-pressed="false" aria-controls="gallery-grid">Residencial</button>
+            <button type="button" class="filter-button" data-filter="commercial" aria-pressed="false" aria-controls="gallery-grid">Comercial / Industrial</button>
+          </div>
+        </div>
+        <div class="gallery-grid" id="gallery-grid">
+          <button class="gallery-item gallery-large" type="button" data-category="residential" data-title="Luz para compartir" data-image="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1600&q=85" aria-label="Ampliar proyecto residencial: Luz para compartir" aria-haspopup="dialog">
+            <span class="gallery-image" style="--image:url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=80')"></span><span class="gallery-caption"><span>RESIDENCIAL · DOMOS</span><strong>Luz para compartir</strong><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="commercial" data-title="Estructura a gran escala" data-image="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1600&q=85" aria-label="Ampliar proyecto comercial: Estructura a gran escala" aria-haspopup="dialog">
+            <span class="gallery-image" style="--image:url('https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=80')"></span><span class="gallery-caption"><span>COMERCIAL · ESTRUCTURAS</span><strong>Estructura a gran escala</strong><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="residential" data-title="Detalles con carácter" data-image="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1600&q=85" aria-label="Ampliar proyecto residencial: Detalles con carácter" aria-haspopup="dialog">
+            <span class="gallery-image" style="--image:url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=80')"></span><span class="gallery-caption"><span>RESIDENCIAL · ACABADOS</span><strong>Detalles con carácter</strong><i aria-hidden="true">↗</i></span>
+          </button>
+          <button class="gallery-item" type="button" data-category="commercial" data-title="Precisión en cada unión" data-image="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1600&q=85" aria-label="Ampliar proyecto industrial: Precisión en cada unión" aria-haspopup="dialog">
+            <span class="gallery-image" style="--image:url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1000&q=80')"></span><span class="gallery-caption"><span>INDUSTRIAL · FABRICACIÓN</span><strong>Precisión en cada unión</strong><i aria-hidden="true">↗</i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-process" id="proceso" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-heading section-heading-row reveal">
+          <div><p class="eyebrow">04 — DE LA IDEA A LA OBRA</p><h2 id="process-title">Un proceso claro.<br><span>Un resultado sólido.</span></h2></div>
+          <p>Te acompañamos de principio a fin, con comunicación directa y atención al detalle.</p>
+        </div>
+        <div class="process-line" aria-hidden="true"><span id="process-progress"></span></div>
+        <ol class="process-grid">
+          <li class="process-step reveal"><span class="step-number">01</span><span class="step-icon" aria-hidden="true">⌖</span><h3>Visita técnica</h3><p>Visitamos Piedecuesta y el área metropolitana para conocer el espacio y tomar medidas.</p></li>
+          <li class="process-step reveal"><span class="step-number">02</span><span class="step-icon" aria-hidden="true">⌁</span><h3>Diseño y presupuesto</h3><p>Definimos materiales, propuesta y alcance para que decidas con claridad.</p></li>
+          <li class="process-step reveal"><span class="step-number">03</span><span class="step-icon" aria-hidden="true">⚒</span><h3>Fabricación</h3><p>Transformamos el diseño en taller, cuidando cada corte, unión y acabado.</p></li>
+          <li class="process-step reveal"><span class="step-number">04</span><span class="step-icon" aria-hidden="true">✓</span><h3>Instalación garantizada</h3><p>Instalamos con precisión y verificamos contigo el resultado final.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section-faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-layout">
+        <div class="section-heading reveal"><p class="eyebrow">05 — RESPUESTAS DIRECTAS</p><h2 id="faq-title">¿Tienes dudas?<br><span>Las resolvemos.</span></h2><p>Si necesitas algo más específico, conversemos sobre tu proyecto.</p><a class="text-link" href="#cotizar">Escríbenos <span aria-hidden="true">↗</span></a></div>
+        <div class="faq-list">
+          <article class="faq-item reveal"><h3><button class="faq-question" id="faq-q1" type="button" aria-expanded="false" aria-controls="faq-a1"><span>¿La visita técnica y toma de medidas tiene costo?</span><i aria-hidden="true">+</i></button></h3><div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1" hidden><div><p>Coordinamos la visita y las condiciones de la toma de medidas en Piedecuesta y su área metropolitana al conversar sobre el proyecto. Escríbenos para confirmar disponibilidad y alcance.</p></div></div></article>
+          <article class="faq-item reveal"><h3><button class="faq-question" id="faq-q2" type="button" aria-expanded="false" aria-controls="faq-a2"><span>¿Qué material puedo elegir para mi domo y qué garantía tiene?</span><i aria-hidden="true">+</i></button></h3><div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2" hidden><div><p>Trabajamos alternativas de policarbonato y vidrio templado. La elección depende del diseño, la estructura y el uso; la garantía se especifica en la cotización según materiales y alcance del proyecto.</p></div></div></article>
+          <article class="faq-item reveal"><h3><button class="faq-question" id="faq-q3" type="button" aria-expanded="false" aria-controls="faq-a3"><span>¿Los portones se pueden automatizar?</span><i aria-hidden="true">+</i></button></h3><div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3" hidden><div><p>Sí. Podemos preparar el portón para automatización o conversar sobre la instalación de un motor incluido, de acuerdo con el tamaño, peso y frecuencia de uso.</p></div></div></article>
+          <article class="faq-item reveal"><h3><button class="faq-question" id="faq-q4" type="button" aria-expanded="false" aria-controls="faq-a4"><span>¿Pueden trabajar con planos arquitectónicos o diseñar algo personalizado?</span><i aria-hidden="true">+</i></button></h3><div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4" hidden><div><p>Recibimos planos y referencias, y también desarrollamos propuestas a medida. Para bodegas, conjuntos y proyectos especiales revisamos el alcance técnico antes de presupuestar.</p></div></div></article>
+          <article class="faq-item reveal"><h3><button class="faq-question" id="faq-q5" type="button" aria-expanded="false" aria-controls="faq-a5"><span>¿Cuánto tarda y cómo se realiza el pago?</span><i aria-hidden="true">+</i></button></h3><div class="faq-answer" id="faq-a5" role="region" aria-labelledby="faq-q5" hidden><div><p>El plazo depende del diseño, materiales y escala; te compartimos tiempos estimados y forma de pago en la cotización para que tengas claridad antes de iniciar.</p></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-contact" id="cotizar" aria-labelledby="contact-title">
+      <div class="container contact-layout">
+        <div class="contact-copy reveal"><p class="eyebrow">06 — EMPECEMOS</p><h2 id="contact-title">Tu próximo proyecto<br><span>empieza aquí.</span></h2><p>Cuéntanos qué tienes en mente. Te responderemos para conocer los detalles y preparar una cotización a tu medida.</p><div class="contact-location"><span aria-hidden="true">⌖</span><span> Piedecuesta, Santander<br><small>Área metropolitana</small></span></div></div>
+        <form class="quote-form reveal" id="quote-form" novalidate>
+          <fieldset class="client-type"><legend>¿Qué tipo de proyecto tienes?</legend><label><input type="radio" name="clientType" value="Residencial" checked><span>Residencial</span></label><label><input type="radio" name="clientType" value="Comercial / Industrial"><span>Comercial / Industrial</span></label></fieldset>
+          <div class="form-grid">
+            <div class="form-field"><label for="service">Servicio</label><select id="service" name="service" required><option value="">Selecciona un servicio</option><option>Domos</option><option>Puertas</option><option>Rejas</option><option>Ventanas</option><option>Estructuras metálicas</option></select><p class="field-error" id="service-error" role="alert"></p></div>
+            <div class="form-field"><label for="city">Sector / ciudad</label><select id="city" name="city" required><option value="">Selecciona una ciudad</option><option>Piedecuesta</option><option>Floridablanca</option><option>Girón</option><option>Piedecuesta</option></select><p class="field-error" id="city-error" role="alert"></p></div>
+            <div class="form-field form-full"><label for="description">Medidas o descripción</label><textarea id="description" name="description" rows="3" minlength="8" placeholder="Cuéntanos sobre el espacio, medidas aproximadas o acabados que tienes en mente" required></textarea><p class="field-error" id="description-error" role="alert"></p></div>
+            <div class="form-field form-full"><label for="phone">Teléfono de contacto</label><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ej. 300 123 4567 o +57 300 123 4567" required><p class="field-hint">Celular colombiano o teléfono fijo de Piedecuesta.</p><p class="field-error" id="phone-error" role="alert"></p></div>
+          </div>
+          <button class="button button-primary submit-button" type="submit" aria-label="Enviar datos para cotización por WhatsApp" aria-expanded="false" aria-controls="form-confirmation">Enviar por WhatsApp <span aria-hidden="true">↗</span></button>
+          <p class="form-privacy">Al enviar, se abrirá WhatsApp con los datos que compartiste.</p>
+          <div class="form-confirmation" id="form-confirmation" role="status" aria-live="polite" hidden><strong>Tu mensaje está listo.</strong><span>Si no se abrió WhatsApp, continúa con este enlace:</span><a id="whatsapp-fallback" href="#" target="_blank" rel="noopener noreferrer">Abrir conversación en WhatsApp</a></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <a class="whatsapp-float" id="whatsapp-float" href="https://wa.me/573000000000" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" aria-expanded="false" aria-controls="cotizar">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.8a8.6 8.6 0 0 1-12.7 7.5L3 20.5l1.3-4.6a8.6 8.6 0 1 1 16.2-4.1Z"/><path d="M8.2 7.8c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.7 1.7c.1.3.1.5-.1.7l-.5.6c-.2.2-.2.4 0 .7.5.9 1.3 1.6 2.2 2.1.3.2.5.2.7-.1l.7-.8c.2-.2.4-.3.7-.2l1.6.8c.3.2.5.2.5.5 0 .4-.2 1.2-.8 1.7-.5.5-1.3.7-2 .5-1.1-.3-2.5-.9-3.8-2.1-1.1-1-2-2.3-2.3-3.4-.3-.8 0-1.8.4-2.6Z"/></svg>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="#inicio" aria-label="Volver al inicio"><span class="brand-mark">MP</span><span class="brand-copy"><strong>Manuel Pedraza</strong><small>Ornamentación</small></span></a><p>Piedecuesta, Santander · Colombia</p><p>© <span id="current-year"></span> Manuel Pedraza Ornamentación</p><a class="back-top" href="#inicio">Volver arriba ↑</a></div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada del proyecto" aria-hidden="true" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Cerrar imagen ampliada" aria-expanded="true" aria-controls="lightbox">×</button>
+    <figure><img id="lightbox-image" src="" alt=""><figcaption id="lightbox-caption"></figcaption></figure>
+  </div>
+</body>
+</html>
