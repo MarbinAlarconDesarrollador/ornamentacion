@@ -1,5 +1,5 @@
 /* Interacciones progresivas de Manuel Pedraza Ornamentación. */
-const WA_NUMBER = '573000000000';
+const WA_NUMBER = '573205578471';
 const THEME_KEY = 'mp-theme';
 const A11Y_KEY = 'mp-a11y';
 
