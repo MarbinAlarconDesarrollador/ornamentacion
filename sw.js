@@ -1,5 +1,5 @@
 /* Caché offline de la aplicación y recursos visuales. */
-const VERSION = 'mp-ornamentacion-v3';
+const VERSION = 'mp-ornamentacion-v4';
 const SHELL_CACHE = `${VERSION}-shell`;
 const RUNTIME_CACHE = `${VERSION}-runtime`;
 const SHELL = ['./index.html', './styles.css', './app.js', './manifest.json'];
